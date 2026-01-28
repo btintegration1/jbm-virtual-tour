@@ -1,0 +1,330 @@
+#: locale=en
+
+## Action
+
+### URL
+WebFrame_22F9EEFF_0C1A_2293_4165_411D4444EFEA_mobile.url = https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14377.55330038866!2d-73.99492968084243!3d40.75084469078082!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c259a9f775f259%3A0x999668d0d7c3fd7d!2s400+5th+Ave%2C+New+York%2C+NY+10018!5e0!3m2!1ses!2sus!4v1467271743182" width="600" height="450" frameborder="0" style="border:0" allowfullscreen>
+
+## Hotspot
+
+### Tooltip
+HotspotPanoramaOverlayArea_8B446B71_C899_9B44_41CB_7C46AC1AE903.toolTip = 214
+HotspotMapOverlayArea_A2CFCAFE_F8AE_E53C_41D1_C72EE921E76E.toolTip = 214
+HotspotPanoramaOverlayArea_8A58F4D0_C89A_6D44_41EB_14FD40D9FDFB.toolTip = 216
+HotspotMapOverlayArea_A145977F_F8AA_AB3C_41E5_DAB614DD0CE4.toolTip = 216
+HotspotMapOverlayArea_DC91E5FD_F8AA_EF3C_41E4_04367470CFAF.toolTip = 217
+HotspotPanoramaOverlayArea_8AC4E8DD_C89A_A57C_41E4_2BC69B5754E3.toolTip = 217
+HotspotPanoramaOverlayArea_B6CDA331_F899_E4C4_41E3_B0687937DFDF.toolTip = AV Booth
+HotspotPanoramaOverlayArea_B79F3225_F89E_A4CC_41CC_2D4B01ADBB45.toolTip = AV Booth
+HotspotMapOverlayArea_A9CBE6CC_F899_AD5C_41EA_B59BC77EFBD7.toolTip = Ampitheater
+HotspotPanoramaOverlayArea_B6831FCD_F897_9B5C_41E3_86A7F0EA3700.toolTip = Ampitheater
+HotspotMapOverlayArea_A7BE8AEC_F8B9_A55C_41D4_21F883CA155D.toolTip = Ampitheater
+HotspotMapOverlayArea_A14028F5_F8BA_654C_41E8_1FD6DF2DFE6B.toolTip = Ampitheater \
+Balcony
+HotspotPanoramaOverlayArea_98785F67_C8AF_9B4C_41DA_98297C3D820E.toolTip = Ampitheater Balcony
+HotspotPanoramaOverlayArea_959886F3_C9A9_AD44_41AD_F5B51C6D36EE.toolTip = Ampitheater Entrance
+HotspotPanoramaOverlayArea_EC75E9BD_F1F4_5B42_41EB_2C03D5198D23.toolTip = Balcony
+HotspotPanoramaOverlayArea_B6C53207_F89A_A4CC_41C3_50D67FC94E2D.toolTip = Balcony
+HotspotPanoramaOverlayArea_8E096116_C8FB_A4CC_41D1_EC8810B6A2CA.toolTip = Bray
+HotspotMapOverlayArea_A7343121_F8AE_A4C4_41CC_F39A71DCFF60.toolTip = Bray
+HotspotMapOverlayArea_AB2B1BC1_F8F6_9B44_41D4_8F74959F6991.toolTip = Cafeteria
+HotspotPanoramaOverlayArea_D8B5FB75_F270_8745_41CA_9EAB96E7220C.toolTip = Cafeteria
+HotspotPanoramaOverlayArea_857CA100_C89E_E4C4_41EC_4DB0BCC2B19E.toolTip = Cafeteria
+HotspotPanoramaOverlayArea_74483A70_5933_59A9_419F_E5E07F649723.toolTip = Classrooms
+HotspotMapOverlayArea_A28463C7_F8AE_EB4C_419C_AB55F2C78B75.toolTip = Classrooms Atrium
+HotspotPanoramaOverlayArea_8ECD8B7E_C8EA_9B3C_41DD_4862BDEBD2E6.toolTip = Downstairs \
+(1st Floor)
+HotspotMapOverlayArea_A1AB698B_F8BA_A7C4_41D3_BBD194C1C293.toolTip = Downstairs \
+(1st Floor)
+HotspotPanoramaOverlayArea_8EEAA231_C8F6_64C4_41EA_B3F258F0AEAA.toolTip = Downstairs \
+(1st Floor)
+HotspotMapOverlayArea_47084ADA_5955_5E99_41C8_6E56A2995504.toolTip = Downstairs \
+(2nd Floor)
+HotspotPanoramaOverlayArea_2402CDC2_695D_BAE9_4176_780F60054A5A.toolTip = Downstairs \
+(2nd Floor)
+HotspotPanoramaOverlayArea_D1B18B16_F1F4_5F4E_41BE_C1485A64A2A5.toolTip = Downstairs \
+(Ground Floor)
+HotspotMapOverlayArea_219EC732_6933_77A9_41C6_7A7E95965DDA.toolTip = Downstairs \
+(To 2nd Floor Classrooms)
+HotspotMapOverlayArea_A87FFC59_F8EA_BD44_41C2_3F80AA9590D7.toolTip = Downstairs \
+(To Ampitheater)
+HotspotPanoramaOverlayArea_7A118CBA_594F_FA99_41AA_D6222439BCD9.toolTip = Downstairs \
+(To Classrooms)
+HotspotMapOverlayArea_AAF8415F_F8EB_E77C_41E7_2C39F49429E0.toolTip = Downstairs (To Main Entrance)
+HotspotPanoramaOverlayArea_87D0F1D2_C8AE_A744_41A6_894C3A86D8F9.toolTip = Elements Cafe
+HotspotMapOverlayArea_AA1AA43C_F8F9_ED3C_41A0_5927D6CCC323.toolTip = Elements Cafe
+HotspotPanoramaOverlayArea_834A29F0_C897_A744_41E2_8C634F4F110D.toolTip = Elements Cafe
+HotspotPanoramaOverlayArea_EAF480D4_F1EC_2AC2_41E5_5966BD854748.toolTip = Elements Cafe
+HotspotPanoramaOverlayArea_EF804AA9_F1EC_F942_41EB_9B1CF0D3DFE9.toolTip = Elements Cafe
+HotspotPanoramaOverlayArea_82317DED_C8EE_FF5C_41CA_8335BA6F9621.toolTip = Elements Cafe
+HotspotPanoramaOverlayArea_681C9A0A_C9A9_A4C4_41DD_CD0F7AF4A162.toolTip = Lobby
+HotspotMapOverlayArea_A5DDD520_F899_ACC4_41E3_CAD363DFD87F.toolTip = Lobby
+HotspotPanoramaOverlayArea_95843415_C9AA_ECCC_41E5_BD0245C82ADB.toolTip = Lobby
+HotspotPanoramaOverlayArea_871AEB68_C8AB_BB44_41E4_01F700511EE5.toolTip = Lobby
+HotspotPanoramaOverlayArea_863CDEB6_C897_FDCC_41C4_E970559F1759.toolTip = Lobby
+HotspotMapOverlayArea_A2BB1EFA_F8A9_BD44_41EB_38358775F57C.toolTip = Lounges
+HotspotPanoramaOverlayArea_744B0909_593D_5B7B_41A8_E38F1D992379.toolTip = Lounges
+HotspotPanoramaOverlayArea_9697BF83_C9AE_7BC4_41B9_F404E8F4C443.toolTip = Main Entrance
+HotspotMapOverlayArea_A45A22C7_F89F_E54C_41EB_F3C21E210642.toolTip = Main Entrance
+HotspotPanoramaOverlayArea_87C4D88F_C8A9_A5DC_41E3_73A75651F38C.toolTip = Main Entrance
+HotspotPanoramaOverlayArea_DAC71B41_F210_80BD_41E4_C924FFB75CB0.toolTip = Pechet
+HotspotPanoramaOverlayArea_818809CC_C8EE_A75C_41DD_296E856F38E4.toolTip = Pechet
+HotspotPanoramaOverlayArea_80302B47_C8EA_FB4C_41E0_6F5CC2AC10ED.toolTip = Pechet
+HotspotPanoramaOverlayArea_8ED3A572_C8F9_AF44_41D2_CA72B0D6ABC0.toolTip = Pechet
+HotspotMapOverlayArea_A6A2E182_F896_A7C4_41DF_6D9C5DA7050A.toolTip = Pechet
+HotspotPanoramaOverlayArea_C144EE63_F08B_F1CF_41E8_15895E30C412.toolTip = Podium Tools
+HotspotPanoramaOverlayArea_B7AEE7E0_F899_AB44_41D4_642F729179CD.toolTip = Podium Tools
+HotspotMapOverlayArea_A079F26E_F8AA_655C_41CE_5793C904C16C.toolTip = Rotunda
+HotspotPanoramaOverlayArea_7A00E8B4_594E_BAA9_41D0_C821D8534E91.toolTip = Rotunda
+HotspotPanoramaOverlayArea_7E4CC5E3_5973_4AAF_41D3_C8B242DA988A.toolTip = Rotunda
+HotspotPanoramaOverlayArea_7C4AD047_597D_49F7_41CF_F884FCDB3131.toolTip = Rotunda
+HotspotPanoramaOverlayArea_75DB9CFD_5932_DA9B_41C0_A34B85D28051.toolTip = Rotunda
+HotspotPanoramaOverlayArea_B30DB2D5_F8BA_654C_41E3_C17C9CC6114C.toolTip = To 1st Floor
+HotspotPanoramaOverlayArea_81A46A4B_C8EA_6544_41C2_73EDA9BB9048.toolTip = To Ampitheater
+HotspotPanoramaOverlayArea_EF27AC96_F1ED_D94E_41E8_24EA54525B54.toolTip = To Bray
+HotspotPanoramaOverlayArea_8F7023FE_C8F6_6B3C_4182_15EF28E5C186.toolTip = To Bray
+HotspotPanoramaOverlayArea_8FB222A2_C8EA_65C4_41CC_33E2C5BA0FCD.toolTip = To Bray
+HotspotPanoramaOverlayArea_8B562D65_C8EA_BF4C_41E9_EE832DFFBE52.toolTip = To Classrooms
+HotspotPanoramaOverlayArea_D30978AF_F214_D95E_41CE_D1E6E3355395.toolTip = To Classrooms
+HotspotPanoramaOverlayArea_80977A1A_C8E9_A4C4_41E5_6F7C70DA07F0.toolTip = To Elements Cafe
+HotspotPanoramaOverlayArea_8FF9AC7A_C8EA_FD44_41CE_36608437A369.toolTip = To Elements Cafe
+HotspotPanoramaOverlayArea_ADFE8D0A_F89A_FCC4_41DB_043AF8927BA4.toolTip = To Lobby
+HotspotPanoramaOverlayArea_AC73FF7F_F8A9_9B3C_41E7_A425383EC681.toolTip = To Lobby
+HotspotPanoramaOverlayArea_76EEA94C_59CD_BBF9_41C8_5DBF43587041.toolTip = To Lobby
+HotspotPanoramaOverlayArea_8DB3C688_C8EA_EDC4_41D0_E02F5E58596E.toolTip = To Lounges
+HotspotPanoramaOverlayArea_8BD2E3F5_C896_6B4C_41C3_8F2D6B6D3464.toolTip = To Lounges
+HotspotPanoramaOverlayArea_8DD332DC_C8FA_A57C_41EB_05768ACDF472.toolTip = To Pechet
+HotspotPanoramaOverlayArea_EF7861D0_F1F4_2AC2_41D4_7A1F48680101.toolTip = To Pechet & Bray
+HotspotPanoramaOverlayArea_8238EE32_C8EA_7CC4_41E4_746673F6C013.toolTip = To Pechet & Bray
+HotspotPanoramaOverlayArea_80EE5012_C8EF_A4C4_41E7_FBE81B4912E1.toolTip = To Pechet & Bray
+HotspotPanoramaOverlayArea_78008D97_5956_FA97_41CE_CC943383E32E.toolTip = To Rotunda
+HotspotPanoramaOverlayArea_87F07E66_C89B_BD4C_41E9_41014F6BE1CD.toolTip = To Stairs
+HotspotPanoramaOverlayArea_867E8053_C896_6544_41DB_232B2596FA67.toolTip = To Stairs
+HotspotPanoramaOverlayArea_87217594_C8AE_6FCC_41DE_93E8B4BE3F08.toolTip = To Stairs
+HotspotPanoramaOverlayArea_7B0BE860_5955_B9A9_41B6_310676C3E335.toolTip = To Stairs
+HotspotPanoramaOverlayArea_ED6446E0_F21B_D6C2_41E7_292CD35507F4.toolTip = To Stairs
+HotspotPanoramaOverlayArea_8BD215B4_C8EF_AFCC_41B2_EF213F12A945.toolTip = To Stairs
+HotspotPanoramaOverlayArea_B03477FC_F8AA_EB3C_41E8_614D8021D625.toolTip = Upstairs \
+(1st Floor)
+HotspotPanoramaOverlayArea_B6A41DD4_F896_9F4C_41EA_2F3CA255879A.toolTip = Upstairs \
+(1st Floor)
+HotspotPanoramaOverlayArea_B7833629_F899_ACC4_41D9_6542B76C53AE.toolTip = Upstairs \
+(1st Floor)
+HotspotMapOverlayArea_AB7A3410_F899_ACC4_41C9_2E0445EBAB32.toolTip = Upstairs \
+(1st Floor)
+HotspotPanoramaOverlayArea_B7CB3AD4_F8A9_A54C_41A5_140590440507.toolTip = Upstairs \
+(1st Floor)
+HotspotPanoramaOverlayArea_B0FFD3FD_F8AA_AB3C_41E2_63245E9C5949.toolTip = Upstairs \
+(1st Floor)
+HotspotPanoramaOverlayArea_8771AB95_C8A9_BBCC_41D2_060F8BFEFAE4.toolTip = Upstairs \
+(2nd Floor)
+HotspotMapOverlayArea_AB09AB60_F8E9_BB44_41E9_CF3EFE12A45D.toolTip = Upstairs \
+(2nd Floor)
+HotspotMapOverlayArea_A1A22472_F8BA_AD44_41D1_ADFCA2BBE80E.toolTip = Upstairs \
+(3rd Floor)
+HotspotPanoramaOverlayArea_78D260D2_5955_4AE9_41C8_3AB4AB0E6E93.toolTip = Upstairs \
+(3rd Floor)
+HotspotPanoramaOverlayArea_B37558FA_F8B6_E544_41E5_C29023C4FA8C.toolTip = Upstairs \
+(To 1st Floor)
+HotspotPanoramaOverlayArea_AD27E55E_F8AF_AF7C_41D2_0560B660F9ED.toolTip = Upstairs \
+(To 1st Floor)
+HotspotMapOverlayArea_A49DE620_F896_6CC4_41E6_2C9189582B31.toolTip = Upstairs \
+(To Elements Cafe)
+HotspotPanoramaOverlayArea_7A10DD38_594E_DB99_41B8_E5CA48B3A2C4.toolTip = Upstairs \
+(To Rotunda)
+
+## Media
+
+### Floorplan
+
+### Image
+imlevel_370505A3_694F_4AAF_41D1_B828A8151722.url = media/map_A32DDFE5_F896_7B4C_41EB_ED2BAF2F5B19_en_0.webp
+imlevel_370515A3_694F_4AAF_41CD_B41F112E28C8.url = media/map_A32DDFE5_F896_7B4C_41EB_ED2BAF2F5B19_en_1.webp
+imlevel_370565A3_694F_4AAF_41C9_DFF62714E148.url = media/map_A32DDFE5_F896_7B4C_41EB_ED2BAF2F5B19_en_2.webp
+imlevel_370575A3_694F_4AAF_41C4_C395EA4646B2.url = media/map_A32DDFE5_F896_7B4C_41EB_ED2BAF2F5B19_en_3.webp
+imlevel_370545A3_694F_4AAF_4192_C875465B9CD3.url = media/map_A32DDFE5_F896_7B4C_41EB_ED2BAF2F5B19_en_4.webp
+imlevel_370835E2_694F_4AA9_41BE_64DD67413896.url = media/map_DC7B7971_F896_A744_41C6_FFBF000C0210_en_0.webp
+imlevel_370815E2_694F_4AA9_41D3_2DC50FB9B6D3.url = media/map_DC7B7971_F896_A744_41C6_FFBF000C0210_en_1.webp
+imlevel_370865E2_694F_4AA9_41B3_56050AF72BEA.url = media/map_DC7B7971_F896_A744_41C6_FFBF000C0210_en_2.webp
+imlevel_3708A5E3_694F_4AAF_41D8_57E21E7DC90B.url = media/map_DC7B7971_F896_A744_41C6_FFBF000C0210_en_3.webp
+imlevel_3708B5E3_694F_4AAF_41AA_043D0E53C18E.url = media/map_DC7B7971_F896_A744_41C6_FFBF000C0210_en_4.webp
+imlevel_370A65F7_694F_4A97_41C8_F5520593878C.url = media/map_DC7EBBF9_F896_FB44_41EA_10AA14D8C2BA_en_0.webp
+imlevel_370AA5F7_694F_4A97_41D4_99EFF6CBEA99.url = media/map_DC7EBBF9_F896_FB44_41EA_10AA14D8C2BA_en_1.webp
+imlevel_370AB5F7_694F_4A97_41D6_7ED2C8B9A69C.url = media/map_DC7EBBF9_F896_FB44_41EA_10AA14D8C2BA_en_2.webp
+imlevel_370A95F7_694F_4A97_419C_C1B36AED3674.url = media/map_DC7EBBF9_F896_FB44_41EA_10AA14D8C2BA_en_3.webp
+imlevel_370AF5F7_694F_4A97_41CB_E15087418668.url = media/map_DC7EBBF9_F896_FB44_41EA_10AA14D8C2BA_en_4.webp
+imlevel_3707B5CD_694F_4AFB_41CA_09C1002BD12E.url = media/map_DC883920_F896_A4C4_41E8_6B5272F5B4CC_en_0.webp
+imlevel_370795CE_694F_4AF9_41CA_F10DABAB2716.url = media/map_DC883920_F896_A4C4_41E8_6B5272F5B4CC_en_1.webp
+imlevel_3707F5CE_694F_4AF9_41A9_1442D152E759.url = media/map_DC883920_F896_A4C4_41E8_6B5272F5B4CC_en_2.webp
+imlevel_3707D5CE_694F_4AF9_41D4_A84C1B59B5CC.url = media/map_DC883920_F896_A4C4_41E8_6B5272F5B4CC_en_3.webp
+
+### Title
+map_DC883920_F896_A4C4_41E8_6B5272F5B4CC.label = 1st Floor Floorplan
+panorama_9B94C003_C8AA_E4C4_41C8_CBD9D7EE45FC.label = 1st Floor Stairs
+panorama_9CEE7032_C896_A4C4_41DB_C1E206EBE461.label = 214
+panorama_D2719848_F22C_59C2_41EA_BA11320C2DAE.label = 214 Back
+panorama_9C08B92D_C896_A4DC_41E6_9007759543D5.label = 216
+panorama_9C4AF886_C896_65CC_41E0_498E11CCB43B.label = 216 Back
+panorama_9C2F82FA_C899_E544_41E2_C18EB89A1BC6.label = 217
+panorama_9C58E75F_C899_AB7C_41E2_E7CCD2E608AF.label = 217 Back
+panorama_4CF3908C_5936_C979_41C7_E776CCF044E5.label = 2nd Floor Corner
+map_DC7B7971_F896_A744_41C6_FFBF000C0210.label = 2nd Floor Floorplan
+panorama_9CC8E331_C896_A4C4_41D7_07A2ED63BABD.label = 2nd Floor Lounges
+panorama_9CF7EF98_C896_9BC4_41DF_DFEE817D503C.label = 2nd Floor Stairs
+panorama_4031771C_593F_F799_419B_B12AB0A1D1D6.label = 3rd Floor Corner
+map_DC7EBBF9_F896_FB44_41EA_10AA14D8C2BA.label = 3rd Floor Floorplan
+panorama_4028565A_593F_4999_41A9_9DB9EEE94E99.label = 3rd Floor Hallway
+panorama_4108CEA1_593E_B6AB_41D0_8D6D9F668579.label = 3rd Floor Stairs
+panorama_9DFF7F92_C8AA_BBC4_41EB_61D9164CA5A6.label = Aliquots
+panorama_9DE28301_C8AB_A4C4_41D1_3735F8119A03.label = Aliquots Hallway
+panorama_9CEDF957_C8BB_A74C_41E9_FC38E3E2897D.label = Ampitheater
+panorama_9C1158C4_C8BA_A54C_41DB_04EA13320411.label = Ampitheater Back
+panorama_9C1B2CC7_C8BA_9D4C_41E7_F56221D7A14A.label = Ampitheater Balcony
+panorama_9C9E28D2_C8BB_A544_41E7_09B5C7F1B468.label = Ampitheater Front
+panorama_9FEB244F_C8B6_AD5C_41DF_A0DF7588248C.label = Ampitheater Stairs
+panorama_9C6446C4_C8BA_ED4C_41DD_4AF361E31223.label = Ampitheather Entrance
+panorama_9F021A1B_C8AE_A4C4_41E2_93FA4E5BDC9E.label = Behind Aliquots
+panorama_9C668099_C8A9_A5C4_41E9_13FEFB156C72.label = Bray
+panorama_9CDFEB55_C8A9_9B4C_41EC_1F6D124890E3.label = Bray Corner
+panorama_9E3B70D9_C8AA_A544_4189_1E8C2D6B6A94.label = Cafeteria 2nd level
+panorama_9DA0CE5B_C8A9_9D44_41E2_0FC0E87F486F.label = Cafeteria Center
+panorama_9FE0760A_C8AE_ACC4_41EB_11D666A75BC8.label = Cafeteria Left
+panorama_9C2C9413_C897_ACC4_41E4_C6D453A9D861.label = Classroom Atrium
+panorama_9CD8D4DE_C8AB_ED7C_41EA_BE1A50AFE742.label = Door to Pechet & Bray
+panorama_9CDCE9D9_C8AA_6744_41E7_6F73598D6052.label = Elements Cafe
+map_A32DDFE5_F896_7B4C_41EB_ED2BAF2F5B19.label = Ground Floor Floorplan
+panorama_9C324B21_C8BA_A4C4_41E3_1F1002AB7944.label = Lobby
+panorama_9F1F1C60_C8B7_9D44_41E9_EBA0AF5789EA.label = Lobby 2nd Floor
+panorama_9C15697E_C896_673C_41E4_B87A13AC7BEC.label = Lounges Left
+panorama_9C45496D_C897_A75C_41A3_5C33A49D0300.label = Lounges Right
+panorama_9F09A7F7_C8B9_AB4C_41E7_FF95A9C183EB.label = Main Entrance
+video_C54E3018_F08A_5179_41E2_9C4D8B0D6350.label = Moving Harvard Logo Straight
+panorama_9C03E509_C8AA_6CC4_41EB_99FC42E9590F.label = Outside Pechet
+photo_560C4AF1_D8B9_A544_41ED_7E60F3931D48.label = P2155410
+panorama_9C1FD3DC_C8AA_6B7C_41CA_AD14FDE3862E.label = Pechet
+panorama_9C149ED8_C8AA_BD44_41B1_9BD74A188EFA.label = Pechet Corner
+panorama_9C3E8CF3_C8AA_9D44_41E4_C61283833EE0.label = Pechet Front
+panorama_41D2330D_593D_4F7B_41D3_498E7ADCAB1C.label = Rotunda
+panorama_41C10685_593F_496B_41C7_0C953CB82C3B.label = Rotunda Bathrooms Exit
+panorama_41C9E174_5932_CBA9_41B8_852B6B33161D.label = Rotunda Curve
+panorama_41C0E375_593E_CFAB_4194_86066DB7B6FE.label = Rotunda Front
+panorama_401BE7EC_593D_56B9_41D5_9766B695E24F.label = Rotunda Stairs Exit
+
+### Video
+videolevel_36F32657_694F_4997_41B9_EE780A9F941C.url = media/video_C54E3018_F08A_5179_41E2_9C4D8B0D6350_en.m3u8
+videolevel_36F30657_694F_4997_41CC_DF3EDDF4B57E.url = media/video_C54E3018_F08A_5179_41E2_9C4D8B0D6350_en.mp4
+videolevel_36F32657_694F_4997_41B9_EE780A9F941C.posterURL = media/video_C54E3018_F08A_5179_41E2_9C4D8B0D6350_poster_en.jpg
+videolevel_36F30657_694F_4997_41CC_DF3EDDF4B57E.posterURL = media/video_C54E3018_F08A_5179_41E2_9C4D8B0D6350_poster_en.jpg
+
+### Video Subtitles
+
+## Popup
+
+### Body
+htmlText_C28E285C_F089_F1F9_41E2_5D332B77AEEB.html = <div style="text-align:left; color:#000; "><HTML><BODY><DIV STYLE="text-align:center;font-size:1.0416666666666667vw;"><SPAN STYLE="display:inline-block; letter-spacing:0vw; white-space:pre-wrap;color:#000000;font-family:'Arial, Helvetica, sans-serif';"><SPAN STYLE="color:#ffffff;font-size:1.04vw;"><B><U/></B></SPAN></SPAN></DIV><DIV STYLE="text-align:center;font-size:1.0416666666666667vw;"><SPAN STYLE="display:inline-block; letter-spacing:0vw; white-space:pre-wrap;color:#000000;font-family:'Arial, Helvetica, sans-serif';"><SPAN STYLE="color:#ffffff;font-size:1.04vw;"><B><U/></B></SPAN></SPAN></DIV><DIV STYLE="text-align:center;font-size:1.0416666666666667vw;"><SPAN STYLE="display:inline-block; letter-spacing:0vw; white-space:pre-wrap;color:#000000;font-family:'Arial, Helvetica, sans-serif';"><SPAN STYLE="color:#ffffff;font-size:1.04vw;"><B><U/></B></SPAN></SPAN></DIV><DIV STYLE="text-align:center;font-size:1.0416666666666667vw;"><SPAN STYLE="display:inline-block; letter-spacing:0vw; white-space:pre-wrap;color:#000000;font-family:'Arial, Helvetica, sans-serif';"><SPAN STYLE="color:#ffffff;font-size:1.04vw;"><B><U/></B></SPAN></SPAN></DIV><DIV STYLE="text-align:center;font-size:1.0416666666666667vw;"><SPAN STYLE="display:inline-block; letter-spacing:0vw; white-space:pre-wrap;color:#000000;font-family:'Arial, Helvetica, sans-serif';"><SPAN STYLE="color:#ffffff;font-size:1.04vw;"><B><U/></B></SPAN></SPAN></DIV><DIV STYLE="text-align:center;font-size:1.0416666666666667vw;"><SPAN STYLE="display:inline-block; letter-spacing:0vw; white-space:pre-wrap;color:#000000;font-family:'Arial, Helvetica, sans-serif';"><SPAN STYLE="color:#ffffff;font-size:1.04vw;"><B><U/></B></SPAN></SPAN></DIV><DIV STYLE="text-align:center;font-size:1.0416666666666667vw;"><SPAN STYLE="display:inline-block; letter-spacing:0vw; white-space:pre-wrap;color:#000000;font-family:'Arial, Helvetica, sans-serif';"><SPAN STYLE="color:#ffffff;font-size:1.04vw;"><B><U/></B></SPAN></SPAN></DIV><DIV STYLE="text-align:center;font-size:1.5625vw;"><SPAN STYLE="display:inline-block; letter-spacing:0vw; white-space:pre-wrap;color:#000000;font-family:'Arial, Helvetica, sans-serif';"><SPAN STYLE="color:#ffffff;font-size:1.56vw;font-family:'Open Sans';"><B><U>Podium Tools:</U></B></SPAN></SPAN></DIV><DIV STYLE="text-align:center;font-size:0.36458333333333337vw;"><SPAN STYLE="display:inline-block; letter-spacing:0vw; white-space:pre-wrap;color:#000000;font-family:'Arial, Helvetica, sans-serif';"><SPAN STYLE="color:#ffffff;font-size:0.36vw;font-family:'Open Sans';"><B><U/></B></SPAN></SPAN></DIV><DIV STYLE="text-align:center;font-size:1.40625vw;"><SPAN STYLE="display:inline-block; letter-spacing:0vw; white-space:pre-wrap;color:#000000;font-family:'Arial, Helvetica, sans-serif';"><SPAN STYLE="color:#ffffff;font-size:1.41vw;font-family:'Open Sans';">- HDMI plugin w/ adapters</SPAN></SPAN></DIV><DIV STYLE="text-align:center;font-size:1.40625vw;"><SPAN STYLE="display:inline-block; letter-spacing:0vw; white-space:pre-wrap;color:#000000;font-family:'Arial, Helvetica, sans-serif';"><SPAN STYLE="color:#ffffff;font-size:1.41vw;font-family:'Open Sans';">- Remote clicker for slides</SPAN></SPAN></DIV><DIV STYLE="text-align:center;font-size:1.40625vw;"><SPAN STYLE="display:inline-block; letter-spacing:0vw; white-space:pre-wrap;color:#000000;font-family:'Arial, Helvetica, sans-serif';"><SPAN STYLE="color:#ffffff;font-size:1.41vw;font-family:'Open Sans';">- Powerpoint monitor</SPAN></SPAN></DIV></BODY></HTML></div>
+htmlText_68E97093_D8BF_E5C4_41D1_C69460E88797.html = <div style="text-align:left; color:#000; "><HTML><BODY><DIV STYLE="text-align:center;font-size:1.0416666666666667vw;"><SPAN STYLE="display:inline-block; letter-spacing:0vw; white-space:pre-wrap;color:#000000;font-family:'Arial, Helvetica, sans-serif';"><SPAN STYLE="color:#ffffff;font-size:1.04vw;"><B><U/></B></SPAN></SPAN></DIV><DIV STYLE="text-align:center;font-size:1.0416666666666667vw;"><SPAN STYLE="display:inline-block; letter-spacing:0vw; white-space:pre-wrap;color:#000000;font-family:'Arial, Helvetica, sans-serif';"><SPAN STYLE="color:#ffffff;font-size:1.04vw;"><B><U/></B></SPAN></SPAN></DIV><DIV STYLE="text-align:center;font-size:1.0416666666666667vw;"><SPAN STYLE="display:inline-block; letter-spacing:0vw; white-space:pre-wrap;color:#000000;font-family:'Arial, Helvetica, sans-serif';"><SPAN STYLE="color:#ffffff;font-size:1.04vw;"><B><U/></B></SPAN></SPAN></DIV><DIV STYLE="text-align:center;font-size:1.0416666666666667vw;"><SPAN STYLE="display:inline-block; letter-spacing:0vw; white-space:pre-wrap;color:#000000;font-family:'Arial, Helvetica, sans-serif';"><SPAN STYLE="color:#ffffff;font-size:1.04vw;"><B><U/></B></SPAN></SPAN></DIV><DIV STYLE="text-align:center;font-size:1.0416666666666667vw;"><SPAN STYLE="display:inline-block; letter-spacing:0vw; white-space:pre-wrap;color:#000000;font-family:'Arial, Helvetica, sans-serif';"><SPAN STYLE="color:#ffffff;font-size:1.04vw;"><B><U/></B></SPAN></SPAN></DIV><DIV STYLE="text-align:center;font-size:1.0416666666666667vw;"><SPAN STYLE="display:inline-block; letter-spacing:0vw; white-space:pre-wrap;color:#000000;font-family:'Arial, Helvetica, sans-serif';"><SPAN STYLE="color:#ffffff;font-size:1.04vw;"><B><U/></B></SPAN></SPAN></DIV><DIV STYLE="text-align:center;font-size:1.0416666666666667vw;"><SPAN STYLE="display:inline-block; letter-spacing:0vw; white-space:pre-wrap;color:#000000;font-family:'Arial, Helvetica, sans-serif';"><SPAN STYLE="color:#ffffff;font-size:1.04vw;"><B><U/></B></SPAN></SPAN></DIV><DIV STYLE="text-align:center;font-size:1.5625vw;"><SPAN STYLE="display:inline-block; letter-spacing:0vw; white-space:pre-wrap;color:#000000;font-family:'Arial, Helvetica, sans-serif';"><SPAN STYLE="color:#ffffff;font-size:1.56vw;font-family:'Open Sans';"><B><U>Podium Tools:</U></B></SPAN></SPAN></DIV><DIV STYLE="text-align:center;font-size:0.36458333333333337vw;"><SPAN STYLE="display:inline-block; letter-spacing:0vw; white-space:pre-wrap;color:#000000;font-family:'Arial, Helvetica, sans-serif';"><SPAN STYLE="color:#ffffff;font-size:0.36vw;font-family:'Open Sans';"><B><U/></B></SPAN></SPAN></DIV><DIV STYLE="text-align:center;font-size:1.40625vw;"><SPAN STYLE="display:inline-block; letter-spacing:0vw; white-space:pre-wrap;color:#000000;font-family:'Arial, Helvetica, sans-serif';"><SPAN STYLE="color:#ffffff;font-size:1.41vw;font-family:'Open Sans';">- HDMI plugin w/ adapters</SPAN></SPAN></DIV><DIV STYLE="text-align:center;font-size:1.40625vw;"><SPAN STYLE="display:inline-block; letter-spacing:0vw; white-space:pre-wrap;color:#000000;font-family:'Arial, Helvetica, sans-serif';"><SPAN STYLE="color:#ffffff;font-size:1.41vw;font-family:'Open Sans';">- Remote clicker for slides</SPAN></SPAN></DIV><DIV STYLE="text-align:center;font-size:1.40625vw;"><SPAN STYLE="display:inline-block; letter-spacing:0vw; white-space:pre-wrap;color:#000000;font-family:'Arial, Helvetica, sans-serif';"><SPAN STYLE="color:#ffffff;font-size:1.41vw;font-family:'Open Sans';">- Powerpoint monitor</SPAN></SPAN></DIV></BODY></HTML></div>
+
+## Skin
+
+### Button
+Button_64B24655_C99B_AD4C_41EB_768F8B23E3C3.label = 1st
+Button_605168A0_C99B_A5C4_41E0_9764887A41C3.label = 2nd
+Button_628A4E7B_C99A_9D44_41DD_CAC75443987E.label = 3rd
+Button_307CB5CF_6057_FBCC_4181_83F08F76DF2A.label = AMENITIES
+Button_307F95CE_6057_FBCC_41C7_B333F07C8122.label = Bar
+Button_307F85CE_6057_FBCC_41D3_51C00DB92A20.label = Chill Out
+Button_41E392A5_60B9_0A08_41BF_F6AAFA87203B.label = FLOORPLAN
+Button_D32A7F27_F119_FC28_41BD_1E128DDAE9CA.label = FLOORS
+Button_4CF1FD24_5A86_3DF2_41B3_7CDBA2E3D44A.label = Fullscreen
+Button_61C8AFD5_C99A_9B4C_41DD_9AADEDDA9D0F.label = Ground
+Button_485BFF41_598E_3DB2_41A9_33F36E014467.label = Gyro
+Button_4DE935B8_5A86_4CD2_41A9_D487E3DF3FBA.label = Hotspots
+Button_41E3D2A5_60B9_0A08_41B7_737D4607570D.label = INFO
+Button_41E382A5_60B9_0A08_41D5_3FD188EFFDD4.label = LOCATION
+Button_718FB1CD_60B6_E5E3_41D6_BCB4CCFDFBDC.label = LOREM IPSUM
+Button_307FD5CE_6057_FBCC_41CC_536DDA444F00.label = Lobby
+Button_3DBB65DA_60CD_FBD4_41D0_4F3B5CD606A9.label = Lorem Ipsum
+Button_3C374402_60CE_5834_41C7_743903F3EAD1.label = Lorem Ipsum
+Button_3C2E84AF_60CE_584B_41C3_79FAE620CCE9.label = Lorem Ipsum
+Button_039B0A9C_60F5_E84C_41B4_85DA5003EEFE.label = Lorem Ipsum
+Button_3B1F3FAF_60CE_684C_41A0_AD93990FC16F.label = Lorem Ipsum
+Button_307F05CE_6057_FBCC_41D6_C582E4F8D33B.label = Lorem Ipsum
+Button_3AEC57F6_60D6_67DD_41D0_694A036298AF.label = Lorem Ipsum
+Button_3B92E10A_60D6_7834_41D1_4B446F9FB434.label = Lorem Ipsum
+Button_3BBB129C_60D6_784C_41D3_B811E1E9E26B.label = Lorem Ipsum
+Button_3BC5B42E_60D6_784D_41A3_6479FA21A1A9.label = Lorem Ipsum
+Button_3BF9B800_60D6_6834_41B0_F6309500A250.label = Lorem Ipsum
+Button_3B197998_60D6_6855_41C7_99A6C32E2384.label = Lorem Ipsum
+Button_3B3C7B5C_60D6_68CD_41D1_FFB577C80ADA.label = Lorem Ipsum
+Button_3C1F1344_60CE_583C_419A_D3E4ACDEA010.label = Lorem Ipsum
+Button_030C6B04_60CA_683C_419C_6C1F0B9EB051.label = Lorem Ipsum
+Button_3C35C0B9_60CD_F854_41CA_2F187FB8960F.label = Lorem Ipsum
+Button_3C58D2BC_60CD_F84C_41D7_7CB447A7D5BF.label = Lorem Ipsum
+Button_3C70C399_60CD_F854_41D6_488C924AD534.label = Lorem Ipsum
+Button_3C69544A_60CD_F835_41CA_C7312C7B3578.label = Lorem Ipsum
+Button_3D8024FE_60CD_F9CC_41D7_A101588235F6.label = Lorem Ipsum
+Button_03AA7C9B_60F5_E854_41D1_C29772B2A455.label = Lorem Ipsum
+Button_3DF12A63_60CD_E8FB_41D0_83B1FB2CC56F.label = Lorem Ipsum
+Button_02C35607_60F5_D83C_41D1_3F7BE5AB7368.label = Lorem Ipsum
+Button_3B3673B8_60CF_B854_41B9_8AC7249D3A1B.label = Lorem Ipsum
+Button_3CA53F6D_60CE_68CC_41D0_97234605DBC6.label = Lorem Ipsum
+Button_3CF0E1E2_60CE_5BF4_4136_3FE02552AC94.label = Lorem Ipsum
+Button_3CE40290_60CE_5854_41D7_2608A956C59B.label = Lorem Ipsum
+Button_3B5DCD73_60CE_E8D4_41A0_A70D622FF822.label = Lorem Ipsum
+Button_027E69DF_60F5_EBCC_41D0_DA549FE430A5.label = Lorem Ipsum
+Button_025CF94C_60F5_E8CC_41C7_4B0565CACC1A.label = Lorem Ipsum
+Button_3C45F5D2_60CE_5BD4_41C0_CC1810D45E29.label = Lorem Ipsum
+Button_023318B5_60F5_E85C_41C2_C8C50D7C368E.label = Lorem Ipsum
+Button_3C96EF55_60CE_E8DC_4180_0D3CE8FCB751.label = Lorem Ipsum
+Button_3B031B65_60CE_E8FC_41CF_18C07E2E58B8.label = Lorem Ipsum
+Button_3C85A007_60CE_F83B_41B9_7D30CC9CF6EC.label = Lorem Ipsum
+Button_3B4F7E10_60CE_E854_41D3_4200495C04EB.label = Lorem Ipsum
+Button_3B66CEDB_60CE_E9D4_41CA_2F3DAC235546.label = Lorem Ipsum
+Button_3CC3E3ED_60CE_FFCC_41C4_C48363B62A80.label = Lorem Ipsum
+Button_0210B80A_60F5_E834_41C2_262A279EA500.label = Lorem Ipsum
+Button_19640B96_60CA_685C_41D0_C3EFCA646A08.label = Lorem Ipsum
+Button_50D923F0_6061_057B_41C9_1D2D7358B7CE.label = MENU
+Button_307E25CE_6057_FBCC_41D1_E295E5C3528A.label = Main Entrance
+Button_307FF5CE_6057_FBCC_41D5_405F882ECED2.label = Meeting Area 1
+Button_307FE5CE_6057_FBCC_41D1_2DA85B874499.label = Meeting Area 2
+Button_41E3F2A5_60B9_0A08_41C3_9FE9C5047659.label = PANORAMAS
+Button_41E3A2A5_60B9_0A08_41BE_55AB547304EE.label = PHOTOS
+Button_41E3B2A5_60B9_0A08_41BC_3A36B4FAF7B8.label = REALTOR
+Button_307E65CE_6057_FBCC_41D4_18C7A0A54239.label = RECEPTION
+Button_307F25D0_6057_FBD4_41B0_5E14C1D2FC22.label = RESTAURANTS
+Button_307F45CE_6057_FBCC_41D5_FD32EE2D5A78.label = ROOMS
+Button_307FC5CE_6057_FBCC_4190_85A741B8DCAC.pressedLabel = Reception
+Button_307FC5CE_6057_FBCC_4190_85A741B8DCAC.label = Reception
+Button_307F65CF_6057_FBCC_41BB_13FA17E2C9AB.label = SPORTS AREA
+Button_307FD5CF_6057_FBCC_41D4_AEEBAD314687.label = SWIMMING POOL
+Button_307FB5CE_6057_FBCC_41AE_9BF529C6E6AF.label = Terrace
+Button_4D1C404A_5A87_C3B6_41BC_63B811C40CD0.label = VR
+
+### Dropdown
+DropDown_057B3A27_3AA3_A1F2_41C0_6BB995D79A09.label = ROOMS
+
+### Image
+Image_05314BAF_3AA1_A6F2_41CB_86A11240FA50.url = skin/Image_05314BAF_3AA1_A6F2_41CB_86A11240FA50_en.png
+Image_05314BAF_3AA1_A6F2_41CB_86A11240FA50_mobile.url = skin/Image_05314BAF_3AA1_A6F2_41CB_86A11240FA50_mobile_en.png
+Image_41E322A5_60B9_0A08_41D0_4D34AC0B3F29.url = skin/Image_41E322A5_60B9_0A08_41D0_4D34AC0B3F29_en.png
+Image_718C71CD_60B6_E5E3_41B9_105D7970318F.url = skin/Image_718C71CD_60B6_E5E3_41B9_105D7970318F_en.jpg
+Image_731CA57E_60BF_A2A1_4190_01076897586C.url = skin/Image_731CA57E_60BF_A2A1_4190_01076897586C_en.jpg
+Image_731CE57E_60BF_A2A1_41CC_3F43DCC7BC6F.url = skin/Image_731CE57E_60BF_A2A1_41CC_3F43DCC7BC6F_en.jpg
+
+### Label
+Label_0E9CEE5D_36F3_E64E_419C_5A94FA5D3CA1_mobile.text = COMPANY NAME
+Label_0C5F23A8_3BA0_A6FF_419F_468451E37918_mobile.text = DOLOR SIT AMET
+Label_0E9CEE5D_36F3_E64E_419C_5A94FA5D3CA1.text = JBM Harvard Medical Conference Center
+Label_0C5F13A8_3BA0_A6FF_41BD_E3D21CFCE151_mobile.text = LOREM
+
+### Multiline Text
+HTMLText_731F057E_60BF_A2A1_41C8_ACE4EB05FF54.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:left;font-size:4.369999999999999vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:'Arial, Helvetica, sans-serif';"><SPAN STYLE="font-size:4.37vmin;">Mauris aliquet neque quis libero consequat vestibulum. Donec lacinia consequat dolor viverra sagittis. Praesent consequat porttitor risus, eu condimentum nunc. Proin et velit ac sapien luctus efficitur egestas ac augue. Nunc dictum, augue eget eleifend interdum, quam libero imperdiet lectus, vel scelerisque turpis lectus vel ligula. Duis a porta sem. Maecenas sollicitudin nunc id risus fringilla, a pharetra orci iaculis. Aliquam turpis ligula, tincidunt sit amet consequat ac, imperdiet non dolor.</SPAN></SPAN></DIV></div>
+HTMLText_718FA1CD_60B6_E5E3_41D3_6335BDF289A6.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:left;font-size:8.330000000000004vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:'Arial, Helvetica, sans-serif';"><SPAN STYLE="font-size:8.33vmin;font-family:'Montserrat';"><B>LOREM IPSUM</B></SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:8.330000000000004vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:'Arial, Helvetica, sans-serif';"><SPAN STYLE="font-size:8.33vmin;font-family:'Montserrat';"><B>DOLOR SIT AME</B></SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:4.720000000000001vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:'Arial, Helvetica, sans-serif';"><SPAN STYLE="color:#f7931e;font-size:4.72vmin;font-family:'Montserrat';"><B>CONSECTETUR ADIPISCING ELIT. MORBI BIBENDUM PHARETRA LOREM, ACCUMSAN SAN NULLA.</B></SPAN></SPAN></DIV><p STYLE="margin:0; line-height:3.61vmin;"><BR STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-size:0.87vmin;font-family:'Arial, Helvetica, sans-serif';"/></p><DIV STYLE="text-align:left;font-size:3.609999999999999vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:'Arial, Helvetica, sans-serif';"><SPAN STYLE="font-size:3.61vmin;">Mauris aliquet neque quis libero consequat vestibulum. Donec lacinia consequat dolor viverra sagittis. Praesent consequat porttitor risus, eu condimentum nunc. Proin et velit ac sapien luctus efficitur egestas ac augue. Nunc dictum, augue eget eleifend interdum, quam libero imperdiet lectus, vel scelerisque turpis lectus vel ligula. Duis a porta sem. Maecenas sollicitudin nunc id risus fringilla, a pharetra orci iaculis. Aliquam turpis ligula, tincidunt sit amet consequat ac, imperdiet non dolor.</SPAN></SPAN></DIV><p STYLE="margin:0; line-height:3.61vmin;"><BR STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-size:0.87vmin;font-family:'Arial, Helvetica, sans-serif';"/></p><DIV STYLE="text-align:left;font-size:3.609999999999999vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:'Arial, Helvetica, sans-serif';"><SPAN STYLE="font-size:3.61vmin;">Integer gravida dui quis euismod placerat. Maecenas quis accumsan ipsum. Aliquam gravida velit at dolor mollis, quis luctus mauris vulputate. Proin condimentum id nunc sed sollicitudin.</SPAN></SPAN></DIV><p STYLE="margin:0; line-height:3.61vmin;"><BR STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-size:0.87vmin;font-family:'Arial, Helvetica, sans-serif';"/></p><DIV STYLE="text-align:left;font-size:5.830000000000001vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:'Arial, Helvetica, sans-serif';"><SPAN STYLE="font-size:5.83vmin;font-family:'Montserrat';"><B>DONEC FEUGIAT:</B></SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:4.369999999999999vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:'Arial, Helvetica, sans-serif';"><SPAN STYLE="font-size:4.37vmin;"> </SPAN><SPAN STYLE="font-size:3.61vmin;">• Nisl nec mi sollicitudin facilisis </SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:3.609999999999999vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:'Arial, Helvetica, sans-serif';"><SPAN STYLE="font-size:3.61vmin;"> • Nam sed faucibus est.</SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:3.609999999999999vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:'Arial, Helvetica, sans-serif';"><SPAN STYLE="font-size:3.61vmin;"> • Ut eget lorem sed leo.</SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:3.609999999999999vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:'Arial, Helvetica, sans-serif';"><SPAN STYLE="font-size:3.61vmin;"> • Sollicitudin tempor sit amet non urna. </SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:3.609999999999999vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:'Arial, Helvetica, sans-serif';"><SPAN STYLE="font-size:3.61vmin;"> • Aliquam feugiat mauris sit amet.</SPAN></SPAN></DIV><p STYLE="margin:0; line-height:3.61vmin;"><BR STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-size:0.87vmin;font-family:'Arial, Helvetica, sans-serif';"/></p><DIV STYLE="text-align:left;font-size:5.830000000000001vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:'Arial, Helvetica, sans-serif';"><SPAN STYLE="font-size:5.83vmin;font-family:'Montserrat';"><B>LOREM IPSUM:</B></SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:5.830000000000001vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:'Arial, Helvetica, sans-serif';"><SPAN STYLE="color:#f7931e;font-size:5.83vmin;font-family:'Montserrat';"><B>$150,000</B></SPAN></SPAN></DIV></div>
+HTMLText_731CF57E_60BF_A2A1_41D7_B81B17089B91.html = <div style="text-align:left; color:#000; "><DIV STYLE="text-align:left;font-size:8.47vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:'Arial, Helvetica, sans-serif';"><SPAN STYLE="color:#f7931e;font-size:8.47vmin;font-family:'Montserrat';"><B>JOHN DOE</B></SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:5.28vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:'Arial, Helvetica, sans-serif';"><SPAN STYLE="font-size:5.28vmin;font-family:'Montserrat';">Licensed Real Estate Salesperson</SPAN></SPAN></DIV><p STYLE="margin:0; line-height:4.15vmin;"><BR STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-size:1.09vmin;font-family:'Arial, Helvetica, sans-serif';"/></p><DIV STYLE="text-align:left;font-size:3.890000000000002vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:'Arial, Helvetica, sans-serif';"><SPAN STYLE="color:#666666;font-size:3.89vmin;font-family:'Montserrat';">Tlf.: +11 111 111 111</SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:3.890000000000002vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:'Arial, Helvetica, sans-serif';"><SPAN STYLE="color:#666666;font-size:3.89vmin;font-family:'Montserrat';">jhondoe@realestate.com</SPAN></SPAN></DIV><DIV STYLE="text-align:left;font-size:3.890000000000002vmin;"><SPAN STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-family:'Arial, Helvetica, sans-serif';"><SPAN STYLE="color:#666666;font-size:3.89vmin;font-family:'Montserrat';">www.loremipsum.com</SPAN></SPAN></DIV><p STYLE="margin:0; line-height:1.09vmin;"><BR STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-size:1.09vmin;font-family:'Arial, Helvetica, sans-serif';"/></p><p STYLE="margin:0; line-height:1.09vmin;"><BR STYLE="display:inline-block; letter-spacing:0vmin; white-space:pre-wrap;color:#000000;font-size:1.09vmin;font-family:'Arial, Helvetica, sans-serif';"/></p></div>
+
+## Tour
+
+### Description
+
+### Title
+tour.name = JBM Harvard Medical Conference Center
